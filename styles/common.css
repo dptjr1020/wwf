@@ -1,0 +1,23 @@
+/* 공통 common.css */
+#wrap {}
+#wrap * {transition: all 0.3s;}
+#wrap .container {
+    min-width: 320px;
+}
+/* mobile design - .sponsor_btn */
+#wrap .container .sponsor_btn {
+    display: flex; flex-flow: row nowrap; justify-content: center; align-items: center;
+    width: 164px; height: 41px;
+    border-radius: 37.5px; background: linear-gradient(90deg, #FE9300, #FF7300);
+    gap: 10px; transition: transform 0.3s, box-shadow 0.3s;
+}
+#wrap .container .sponsor_btn em {
+    font-weight: 500; color: #fff;
+}
+#wrap .container .sponsor_btn::after {
+    content: '>'; display: block;
+    color: #fff; font-size: 0.75rem;
+}
+#wrap .container .sponsor_btn:hover {
+    transform: scale(1.1); box-shadow: 0 0 4px #fff;
+}
