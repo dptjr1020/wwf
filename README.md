@@ -13,6 +13,7 @@
 2. 1번 형제태그에 background-image로 radio, checkbow를 대신할 이미지적용
 3. `input:checked + 배경이미지가 들어간 형제태그 {}` 선택자 준비
 4. 위 3번 선택자에 선택됐을 때 변경될 배경이미지 재연결
+5. 1번 태그 선택자에 `display:none` 적용으로 기존 input 숨기기
 ### option, select 디자인 방법
 * select 대신 div 태그 사용해서 디자인하기(호랑가시나무 객실선택 참고)
 * option 대신 button 또는 a 태그 사용해서 디자인하기

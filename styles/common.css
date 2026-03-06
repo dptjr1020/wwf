@@ -1,7 +1,24 @@
 /* 공통 common.css */
 #wrap {}
 #wrap * {transition: all 0.3s;}
-#wrap .container {min-width: 320px;}
+#wrap .container {
+    min-width: 320px;
+    background-size: cover;
+    background-position: center;
+    padding: 70px 15px;
+}
+#wrap .container .contents {}
+#wrap .container .contents h1 {
+    font-size: 1.38rem; font-weight: 500; line-height: 1.2;
+    letter-spacing: -0.01;
+}
+#wrap .container .contents h1 .highlight {
+    background: #fff; color: #050505; font-weight: 500;
+}
+#wrap .container .contents h1+p {
+    font-size: 0.81rem; line-height: 1.7; font-weight: 500;
+    margin: 22px 0;
+}
 #wrap .container .contents {max-width: 1250px; margin: 0 auto;}
 /* mobile design - .sponsor_btn */
 #wrap .container .sponsor_btn {
