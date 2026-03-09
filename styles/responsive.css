@@ -61,6 +61,21 @@
     }
     #wrap .activity_bg .activity .details li .txt dt {font-size: 2.13rem;}
     #wrap .activity_bg .activity .details li .txt dd {font-size: 1.25rem;}
+    /* --------------------------------------------9행 */
+    #wrap .gift_bg {padding: 200px 80px;}
+    #wrap .gift_bg .gift {text-align: right;}
+    #wrap .gift_bg .gift .gift_title h1 {margin: 0;}
+    #wrap .gift_bg .gift .gift_title {flex-flow:row; justify-content: space-between; align-items:end;}
+    #wrap .gift_bg .gift .donation {
+        grid-template-columns: 1fr 1fr;
+        gap:22px 45px;
+        grid-template-areas: 
+            't_th th_th'
+            'f_th f_th';
+    }
+    #wrap .gift_bg .gift .donation li .gift_img {height: 300px;}
+    /* -------------------------------------10행 */
+    #wrap .pay_info_bg {padding:100px 80px;}
 }/* 1024~1249 */
 @media screen and (min-width:1250px) {
     #wrap .intro {padding: 447px 0 100px;}
@@ -74,10 +89,26 @@
     #wrap .quiz_bg {padding: 150px 355px;}
     #wrap .quiz_bg .quiz .quiz_question h2 {font-size: 3.44rem;}
     /* --------------------------------------공통 */
-    #wrap .container {padding:200px 355px;}
+    #wrap .container {padding:200px 255px;}
     #wrap .container .contents h1 {font-size:3.44rem;}
     #wrap .container .contents h1+p {font-size:2.13rem; margin: 40px 0;}
     /* ----------------------------------------4행 */
     #wrap .reduction_bg .reduction h1+p {margin: 58px 0;}
+    /* ----------------------------------------------9행 */
+    #wrap .gift_bg .gift {text-align: center;}
+    #wrap .gift_bg .gift p {font-size:1.25rem;}
+    #wrap .gift_bg .gift .gift_title {flex-flow:row; justify-content: space-between; align-items:end;}
+    #wrap .gift_bg .gift .donation {
+        margin: 70px auto;
+        gap: 45px;
+        grid-template-areas: 
+            't_th th_th f_th';
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+    #wrap .gift_bg .gift .donation li .gift_img {height: 300px;}
+    /* --------------------------------------------------10행 */
+    #wrap .pay_info_bg {padding: 100px 235px;}
+    #wrap .pay_info_bg .pay_info h1 {font-size: 2.13rem;}
+    #wrap .pay_info_bg .pay_info ul li {font-size: 1.25rem;}
 }
 
